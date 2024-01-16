@@ -1,1 +1,1 @@
-Welcome to the Village & Pillage Arise wiki!
+Welcome to the Micellaneous Additions wiki!
