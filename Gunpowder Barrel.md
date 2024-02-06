@@ -1,0 +1,13 @@
+<h1>Description</h1>
+<p>The gunpowder barrel is highly volatile, known for its unpredictability. Upon contact with fire, the gunpowder
+    inside the barrel, it explodes immediately. This means you can use a burning arrow or flint and steel to ignite it.
+    However, be careful with flint and steel, as you might get caught in the explosion. <br>When the barrel burns,
+    there's a chance it will explode, and this chance increases over time; however, it might also not explode and simply
+    burn, akin to wood. <br>When thebarrel is
+    destroyed by an explosion, it will also detonate, potentially causing further damage. This explosion has zero tick
+    delay, so be careful when placing more next to each other, or your game might not handle it.</p>
+<br>
+<img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/gunpowder_barrel.png?raw=true"
+    alt="gunpowder barrel">
+<h1>Crafting</h1>
+<img src="TODO" alt="crafting of gunpowder barrel">
