@@ -23,7 +23,7 @@
 - [Golden Chainmail Armor](https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Golden-Chainmail-Armor)
 </details>
 
-<summary>Technicall stuff</summary>
+<details><summary>Technicall stuff</summary>
 
 - [Config](https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Config-file)
 - [Other Technicall stuff](https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-techical-stuff)
