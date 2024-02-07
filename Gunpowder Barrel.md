@@ -1,4 +1,4 @@
-<h1>Description</h1>
+<h2>Description</h2>
 <p><strong>The gunpowder barrel</strong> is highly volatile, known for its unpredictability. Upon contact with fire, the gunpowder
     inside the barrel, it explodes immediately. This means you can use a burning arrow or flint and steel to ignite it.
     However, be careful with flint and steel, as you might get caught in the explosion. <br><br>When the barrel burns,
@@ -8,5 +8,5 @@
 <br>
 <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/gunpowder_barrel.png?raw=true"
     alt="gunpowder barrel">
-<h1>Crafting</h1>
+<h2>Crafting</h2>
 <img src="TODO" alt="crafting of gunpowder barrel">
