@@ -1,6 +1,7 @@
 ### [Home](https://github.com/Sn0wix/Miscellaneous-Additions/wiki)
 
 <details><summary>Items</summary>
+
 - [Battle Axes](https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Battle-Axes)
 - [Crushed Diamonds](https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Crushed-Diamond)
 - [Other Items](https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-Items)
@@ -15,9 +16,10 @@
 
 <details><summary>Misc :)</summary>
 
-- Equipment
+- <details><summary>Misc :)</summary>
     - [Redstone Equipment](https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Redstone-Equipment)
     - [Lapis Equipment](https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Lapis-Equipment)
+    </details>
 - [Golden Chainmail Armor](https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Golden-Chainmail-Armor)
 </details>
 
