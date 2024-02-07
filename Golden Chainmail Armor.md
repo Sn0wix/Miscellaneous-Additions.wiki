@@ -7,5 +7,5 @@
 <img src="" alt="golden chainmail armor">
 <br>
 <h1>Crafting</h1>
-<p><strong>See also: <a href="TODO" target="_blank">Golden Chain.</a></strong></p>
+<p><strong>See also: <a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-Blocks#golden-chain" target="_blank">Golden Chain.</a></strong></p>
 <img src="c:\Users\vanek\AppData\Local\Temp\golden_chainmail_armor.png" alt="recipe for golden chainmail armor">
