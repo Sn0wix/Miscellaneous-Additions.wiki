@@ -5,8 +5,7 @@
 <br>
 <br>
 <h1>Popcorn</h1>
-<p>I don't think you need an explenation of what popcorn is :) But in case you do: <a
-        href="https://en.wikipedia.org/wiki/Popcorn" target="_blank">https://en.wikipedia.org/wiki/Popcorn</a>
+<p>I don't think you need an explenation of what popcorn is :)
     <br>Oh, btw you can get it by smelting corn seeds in furnace.
 </p>
 <br>
