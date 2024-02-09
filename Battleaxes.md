@@ -8,7 +8,7 @@
 <br>Oh, and btw <strong>vindicators</strong> can now spawn with <strong>iron swords or iron battleaxes</strong> and <strong>piglin brutes</strong> have a <strong>golden battleaxe</strong>, so be careful out there!
 </p>
 <br>
-<img src="TODO" alt="battleaxes">
+<img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/battle_axes.png?raw=true" alt="battleaxes">
 <br>
 <br>
 <p>
