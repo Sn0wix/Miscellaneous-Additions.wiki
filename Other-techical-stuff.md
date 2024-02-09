@@ -3,12 +3,11 @@
 <br>
 <h1>Tags</h1>
 <h2>Items</h2>
-<p><strong><em>c:battle_axes</em></strong> - all the battle axes in this mod
+<p><strong><em>c:battle_axes</em></strong> - all the battleaxes in this mod
     <br><strong><em>misc_additions:end_relay_chargeable</em></strong> - items, that can charge the end relay
     <br><strong><em>misc_additions:azalea_logs</em></strong> - all the azalea logs as items
 </p>
 <h2>Blocks</h2>
-<p><strong><em>misc_additions:redstone_equipment_rechargeable</em></strong> - blocks, that can charge redsto
-    ne equipment.
+<p><strong><em>misc_additions:redstone_equipment_rechargeable</em></strong> - blocks, that can charge redstone equipment.
     <br><strong><em>misc_additions:azalea_logs</em><strong> - all the azalea logs as blocks
 </p>
