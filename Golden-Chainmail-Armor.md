@@ -8,4 +8,4 @@
 <br>
 <h2>Crafting</h2>
 <p><strong>See also: <a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-Blocks#golden-chain" target="_blank">Golden Chain.</a></strong></p>
-<img src="c:\Users\vanek\AppData\Local\Temp\golden_chainmail_armor.png" alt="recipe for golden chainmail armor">
+<img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/recipes/golden_chainmail_armor.png?raw=true" alt="recipe for golden chainmail armor">
