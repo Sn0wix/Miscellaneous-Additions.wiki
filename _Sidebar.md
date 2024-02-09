@@ -1,5 +1,5 @@
 <a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki"><img
-        src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/logo_wiki.png?raw=true" alt="logo"></a>
+        src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/wiki_logo.png?raw=true" alt="logo"></a>
 <br>
 <details>
     <summary><strong>Items</strong></summary>
@@ -43,7 +43,7 @@
     <summary><strong>Technical stuff</strong></summary>
     <ul>
         <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Config-file">Config</a></li>
-        <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-techical-stuff">Other Technicall
+        <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-techical-stuff">Other Technical
                 stuff</a></li>
     </ul>
 </details>
