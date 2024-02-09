@@ -9,7 +9,6 @@
     <br>Oh, btw you can get it by smelting corn seeds in furnace.
 </p>
 <br>
-<br>
 <h1>Sweet Berries Cookies</h1>
 <p>Sweet berry cookies are very delicious, featuring the lovely taste of sweet berries! You have to try them out.</p>
 <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/recipes/sweet_berries_cookie.png?raw=true"
