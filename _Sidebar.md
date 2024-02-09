@@ -28,12 +28,9 @@
         <li>
             <p><strong>Equipment</strong></p>
             <ul>
-                <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Redstone-Equipment">Redstone
-                        Equipment</a></li>
-                <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Lapis-Equipment">Lapis Equipment</a>
-                </li>
-                <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Golden-Chainmail-Armor">Golden
-                        Chainmail Armor</a></li>
+                <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Redstone-Equipment">Redstone Equipment</a></li>
+                <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Lapis-Equipment">Lapis Equipment</a></li>
+                <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Golden-Chainmail-Armor">Golden Chainmail Armor</a></li>
             </ul>
         </li>
     </ul>
@@ -43,7 +40,6 @@
     <summary><strong>Technical stuff</strong></summary>
     <ul>
         <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Config-file">Config</a></li>
-        <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-techical-stuff">Other Technical
-                stuff</a></li>
+        <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-techical-stuff">Other Technical stuff</a></li>
     </ul>
 </details>
