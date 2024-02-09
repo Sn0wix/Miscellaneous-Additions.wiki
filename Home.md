@@ -22,7 +22,6 @@
 <h2>Can you port to X version?</h2>
 <p>Yes, i can, however, if the version is older than 1.18, i probaly won't do it, because there were a lot of changes
     between these versions.</p>
-<br>
 <h2>I have an idea for the mod</h2>
 <p>That's great, and i would really like to hear it. You can contact me on <a href="https://discord.gg/kYUyUA933M"
         target="_blank">discord</a>, or if you are a developer, you can create a pull request and i will look into it.
