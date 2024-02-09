@@ -1,6 +1,6 @@
 <h2>Description</h2>
 <p>Lapis equipment is a netherite armor with a cool texture and special abilities.
-    <br>It has <strong>very high enchantibility</strong> and upon enchanting it, there is a 30% chance of <strong>getting mending</strong>.
+    <br>It has <strong>very high enchantibility</strong> and upon enchanting it, you have 30% chance of getting <strong>mending</strong>.
 </p>
 <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/lapis_armor.png" , alt="lapis armor">
 <h2>Crafting</h2>
