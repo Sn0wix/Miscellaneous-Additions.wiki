@@ -4,7 +4,7 @@
     <strong>charged</strong>. This charged
     state <strong>enhances its performance</strong>, granting bonus damage, but over time, <strong>it's power runs
         out</strong>. <br>This also applies to
-    armor, but with armor, you can simply step on the block and it becomes charged. Charged redstone armor also gains
+    armor, but with armor, you can simply step on the block and it becomes charged. <br>Charged redstone armor also gains
     the <strong>thorns effect</strong>.
 </p>
 <br>
