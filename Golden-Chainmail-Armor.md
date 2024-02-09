@@ -4,7 +4,7 @@
     <br>But you can use it as a decoration for your armory, though.
 </p>
 <br>
-<img src="" alt="golden chainmail armor">
+<img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/golden_chainmail_armor.png?raw=true" alt="golden chainmail armor">
 <br>
 <h2>Crafting</h2>
 <p><strong>See also: <a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-Blocks#golden-chain" target="_blank">Golden Chain.</a></strong></p>
