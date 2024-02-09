@@ -8,4 +8,4 @@
 <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/gunpowder_barrel.png?raw=true"
     alt="gunpowder barrel">
 <h2>Crafting</h2>
-<img src="TODO" alt="crafting of gunpowder barrel">
+<img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/recipes/gunpowder_barrel.png?raw=true" alt="crafting of gunpowder barrel">
