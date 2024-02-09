@@ -1,7 +1,7 @@
 <h2>Description</h2>
 <p><strong>Golden chainmail armor</strong> is not very good for protection. It's weaker than regular chainmail
-    armor and has terrible durability, which is typical for golden equipment.
-    <br>But you can use it as a decoration for your armory.
+    armor and has terrible durability, as is typical for golden equipment.
+    <br>But you can use it as a decoration for your armory, though.
 </p>
 <br>
 <img src="" alt="golden chainmail armor">
