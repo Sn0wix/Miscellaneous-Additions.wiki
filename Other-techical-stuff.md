@@ -4,7 +4,7 @@
 <h1>Tags</h1>
 <h2>Items</h2>
 <p><strong><em>c:battle_axes</em></strong> - all the battle axes in this mod
-    <strong><em>misc_additions:end_relay_chargeable</em></strong> - items, that can charge the end relay
+    <br><strong><em>misc_additions:end_relay_chargeable</em></strong> - items, that can charge the end relay
     <br><strong><em>misc_additions:azalea_logs</em></strong> - all the azalea logs as items
 </p>
 <h2>Blocks</h2>
