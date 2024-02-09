@@ -12,14 +12,13 @@
     our <a href="https://discord.gg/kYUyUA933M" target="_blank">discord</a>.
 </p>
 <br>
+<br>
 <h1>FAQ</h1>
 <h2>Forge?</h2>
 <p>I have no plans for porting to forge, but if you know any forge dev or you are forge dev yourself, let me know.</p>
-<br>
 <h2>Misc or Miscellaneous?</h2>
 <p>The official name is Miscellaneous Additions, but on <a href="https://modrinth.com/mod/miscellaneous-additions"
         target="_blank">Modrinth</a>, you can find it as misc additions. The reason is simple: I want the search engine to index both misc and miscellaneous.</p>
-<br>
 <h2>Can you port to X version?</h2>
 <p>Yes, i can, however, if the version is older than 1.18, i probaly won't do it, because there were a lot of changes
     between these versions.</p>
