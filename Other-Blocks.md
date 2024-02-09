@@ -7,7 +7,7 @@
 <br>
 <h1>Azalea Wood set</h1>
 <p>What kind of wood is the azalea tree made of? Oak? Nope, it's azalea wood!</p>
-<img src="TODO?raw=true"
+<img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/azalea_wood_set.png?raw=true"
     alt="azalea wood set">
 <h1>Golden Chain</h1>
 <p>Golden chain is a decorative block that is crafted from gold (obviously :D) and can be used to craft <a
