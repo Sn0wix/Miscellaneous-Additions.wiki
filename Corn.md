@@ -7,4 +7,4 @@
         chowder</a>, corn seeds, and also
     <a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-Items#popcorn" target="_blank">popcorn</a>.
 </p>
-<img src="TODO" , alt="corn field">
+<img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/corn_field.png" , alt="corn field">
