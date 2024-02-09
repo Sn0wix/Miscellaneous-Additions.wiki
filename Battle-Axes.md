@@ -1,12 +1,12 @@
 <h1>Description</h1>
 <p>
-    <strong>Battle axes</strong> are a new type of weapon. They deal a lot of damage, and by 'a lot,' I mean really a
+    <strong>Battleaxes</strong> are a new type of weapon. They deal a lot of damage, and by 'a lot,' I mean really a
     lot! But on the other hand, they take a very long time to charge. And if this is not enough, they also have a 1 in
     15 chance of blinding the opponent for one second. But when they do this, their durability decreases by two, not
     one. <br>So it's a pretty powerful weapon, right?
 </p>
 <br>
-<img src="TODO" alt="battle axes">
+<img src="TODO" alt="battleaxes">
 <br>
 <br>
 <p>
