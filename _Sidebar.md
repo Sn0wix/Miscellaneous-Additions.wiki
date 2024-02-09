@@ -4,7 +4,7 @@
 <details>
     <summary><strong>Items</strong></summary>
     <ul>
-        <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Battleaxes">Battle Axes</a></li>
+        <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Battleaxes">Battleaxes</a></li>
         <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Crushed-Diamond">Crushed Diamonds</a></li>
         <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Music-Discs">Music Discs</a></li>
         <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-Items">Other Items</a></li>
