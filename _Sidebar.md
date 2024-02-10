@@ -26,7 +26,7 @@
     <summary><strong>Misc :)</strong></summary>
     <ul>
         <li>
-            <p><strong>Equipment</strong></p>
+            <summary><strong>Equipment</strong></summary>
             <ul>
                 <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Redstone-Equipment">Redstone Equipment</a></li>
                 <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Lapis-Equipment">Lapis Equipment</a></li>
