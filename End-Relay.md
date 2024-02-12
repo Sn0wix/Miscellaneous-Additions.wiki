@@ -1,3 +1,3 @@
-<h1>Description<h1>
-<p>It's miserable, that the dimension all about quirky teleportation has the biggest transportation problem in all of minecraft. <strong>End relay (an idea by Kenedain) fixes that</strong>.<br><br>
+<h1>Description</h1>
+<p>It's miserable, that the dimension all about quirky teleportation has the biggest transportation problem in all of minecraft. <strong>End relay</strong> (a concept by <a href="https://youtube.com/@kenadianthecatboy", target="_blank">Kenadain the catboy</a>) fixes that.<br><br>
 It works like this: you place a lodestone at the final destination you want to be teleported to. You pin your compass to it and you keep the compass for later. Then you go to the destination you want to be teleported from. You place down an end relay and you insert the compass into it. The last step is to charge it by 4 end crystals, and now, there is just one thing left to do. Teleport!</p>
