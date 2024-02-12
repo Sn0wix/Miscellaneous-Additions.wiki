@@ -3,6 +3,6 @@
 You are way of the mark!</strong>
 <br>
 <br>
-These awesome <strong>music discs</strong> made by Laudividni and T_en_M are waiting for you, scattered all across the three Minecraft dimensions. Here's how you can get them:
+These awesome music discs made by Laudividni and T_en_M are waiting for you, scattered all across the three Minecraft dimensions. Here's how you can get them:
 
 So, do you still think they are boring?</p>
