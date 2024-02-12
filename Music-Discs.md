@@ -14,6 +14,7 @@
         <li><a href="https://www.youtube.com/watch?v=TyTNzg_nW4o" , target="_blank">Gilded</a> - chance to spawn in
             Bastion
             treasure is 35% and in other Bastion loot* 6%. </li>
+    <br>
         <li><a href="https://www.youtube.com/watch?v=7UHZ3lRCLks" , target="_blank">Guardian</a> - chance for it to drop
             from Elder Guardian is 15%.</li>
         <li><a href="https://www.youtube.com/watch?v=1JvcBo9bEAs" , target="_blank">Raiders</a> - chance for it to spawn
@@ -41,18 +42,23 @@
         <li><a href="https://www.youtube.com/watch?v=eqUDyLmcoN8" , target="_blank">Lightning</a> - when lightning rod
             strikes
             any music disc, it transforms into this one. </li>
+    <br>
         <li><a href="https://www.youtube.com/watch?v=g5DGJINVYxc" , target="_blank">No Escape</a> - chance for it to
             spawn
             in Nether Fortress* is 16%.</li>
+    <br>
         <li><a href="https://www.youtube.com/watch?v=Nxzkt1fhbNk" , target="_blank">Souless</a> - drops from skeletons
             100%
             of the time, but only in Soul Sand valley.
         </li>
+    <br>
         <li><a href="https://www.youtube.com/watch?v=UnCYHw8fsYU" , target="_blank">Mineshaft</a> - chance for it to
             spawn
             guess where, mineshafts*, is 6%.</li>
+    <br>
         <li><a href="https://www.youtube.com/watch?v=6kdj6wy1mzo" , target="_blank">Pumpkin</a> - chance for it to drop
             from witch is 9%.</li>
+    <br>
         <li><a href="https://www.youtube.com/watch?v=XJFPH10L1lc" , target="_blank">Below</a> - chance for it to spawn
             is a shipwreck is 10% and in underwater ruins 12%.</li>
     </lu>
