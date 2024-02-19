@@ -11,53 +11,53 @@
 <h3>Music Discs by <a href="https://youtube.com/@TenM" target="_blank">T_en_M</a></h3>
 <p>
     <lu>
+        <li><a href="https://youtu.be/XJFPH10L1lc?si=SFNCJ9KTSjZjzKmH" target="_blank">Below</a> - chance for it to
+            spawn
+            is a shipwreck is 10% and in underwater ruins 12%.</li>
+        <li><a href="https://youtu.be/0FzYaJmpy_o?si=zPITeje882fsQlA1" target="_blank">Brute</a> - chance for it to drop
+            from Piglin Brute is 10%.</li>
         <li><a href="https://youtu.be/TyTNzg_nW4o?si=04_9s-clT-dF4R0g" target="_blank">Gilded</a> - chance to spawn in
             Bastion treasure* is 35% and in other Bastion loot* 6%. </li>
         <li><a href="https://youtu.be/7UHZ3lRCLks?si=ngIf8LKTHWuuSrmJ" target="_blank">Guardian</a> - chance for it to
             drop
             from Elder Guardian is 15%.</li>
+        <li><a href="https://youtu.be/waAnB93nZu8?si=22Z21YsLOyXyQfP5" target="_blank">Husk</a> - chance for it to drop
+            from Husk is 5%.</li>
+        <li><a href="https://youtu.be/eqUDyLmcoN8?si=WYD3mTAzdlGLmrYr" target="_blank">Lightning</a> - when lightning
+            rod
+            strikes any music disc, it transforms into this one. </li>
+        <li><a href="https://youtu.be/SOTkNS54fYE?si=QmPFhwQUJUizwhwq" target="_blank">Mashup</a> - this is can be
+            crafted from 4 diamonds and music discs Lightning, Shrieker, Souless, The Wither and The Ender Dragon.</li>
+        <li><a href="https://youtu.be/UnCYHw8fsYU?si=iRnYRfC_WG_0ZQ2q" target="_blank">Mineshaft</a> - chance for it to
+            spawn guess where, mineshafts*, is 6%.</li>
+        <li><a href="https://youtu.be/g5DGJINVYxc?si=4JiIQv8yJjni26_5" target="_blank">No Escape (Ft. Laudividni)</a> -
+            chance for it to
+            spawn in Nether Fortress* is 16%.</li>
+        <li><a href="https://youtu.be/6kdj6wy1mzo?si=sBbYcGjkAr_0g9lr" target="_blank">Pumpkin</a> - chance for it to
+            drop
+            from witch is 9%.</li>
         <li><a href="https://youtu.be/1JvcBo9bEAs?si=yffLXYRO0d31hIXz" target="_blank">Raiders</a> - chance for it to
             spawn
             in Pillager Outpost is 50% and in Woodland Mansion* 8%.</li>
+        <li><a href="https://youtu.be/kAOY8SWSphc?si=9w7bHgI8Rkx3fDdw" target="_blank">Shrieker</a> - chance for it to
+            spawn in Ancient City* is 15%.</li>
+        <li><a href="https://youtu.be/R8lm_xkyOwQ?si=q5zMLGCIeZjq0E76" target="_blank">Shrieker X Brute</a> - you can
+            get this one by smithing together music discs Brute and Shrieker.</li>
+        <li><a href="https://youtu.be/Nxzkt1fhbNk?si=HqEDQgRmbElUsDit" target="_blank">Souless</a> - drops from
+            skeletons
+            100% of the time, but only in Soul Sand valley.
+        </li>
         <li><a href="https://youtu.be/nTUEkoQq0mw?si=KUM2SBHcRowi4Vv6" target="_blank">Shulker</a> - chance for spawning
             in
             End City* is 7%.</li>
-        <li><a href="https://youtu.be/waAnB93nZu8?si=22Z21YsLOyXyQfP5" target="_blank">Husk</a> - chance for it to drop
-            from Husk is 5%.</li>
         <li><a href="https://youtu.be/Y8LDHGgN7q0?si=Y-Av4RhXFPuWE-C-" target="_blank">The Ender Dragon</a> - chance for
             it
             to spawn in End City Treasure* is 1%.</li>
         <li><a href="https://youtu.be/E_bClOgwALY?si=pQsKyQ1ha9lJ_U6-" target="_blank">The Wither</a> - drops from The
             Wither every time it gets killed. </li>
-        <li><a href="https://youtu.be/0FzYaJmpy_o?si=zPITeje882fsQlA1" target="_blank">Brute</a> - chance for it to drop
-            from Piglin Brute is 10%.</li>
-        <li><a href="https://youtu.be/kAOY8SWSphc?si=9w7bHgI8Rkx3fDdw" target="_blank">Shrieker</a> - chance for it to
-            spawn in Ancient City* is 15%.</li>
         <li><a href="https://youtu.be/8bWvY809wY8?si=CbpbVp3Xj8yxxtaf" target="_blank">Warden Run</a> - drops from
             Warden
             50% of the time. </li>
-        <li><a href="https://youtu.be/eqUDyLmcoN8?si=WYD3mTAzdlGLmrYr" target="_blank">Lightning</a> - when lightning
-            rod
-            strikes any music disc, it transforms into this one. </li>
-        <li><a href="https://youtu.be/g5DGJINVYxc?si=4JiIQv8yJjni26_5" target="_blank">No Escape (Ft. Laudividni)</a> -
-            chance for it to
-            spawn in Nether Fortress* is 16%.</li>
-        <li><a href="https://youtu.be/Nxzkt1fhbNk?si=HqEDQgRmbElUsDit" target="_blank">Souless</a> - drops from
-            skeletons
-            100% of the time, but only in Soul Sand valley.
-        </li>
-        <li><a href="https://youtu.be/UnCYHw8fsYU?si=iRnYRfC_WG_0ZQ2q" target="_blank">Mineshaft</a> - chance for it to
-            spawn guess where, mineshafts*, is 6%.</li>
-        <li><a href="https://youtu.be/6kdj6wy1mzo?si=sBbYcGjkAr_0g9lr" target="_blank">Pumpkin</a> - chance for it to
-            drop
-            from witch is 9%.</li>
-        <li><a href="https://youtu.be/XJFPH10L1lc?si=SFNCJ9KTSjZjzKmH" target="_blank">Below</a> - chance for it to
-            spawn
-            is a shipwreck is 10% and in underwater ruins 12%.</li>
-        <li><a href="https://youtu.be/SOTkNS54fYE?si=QmPFhwQUJUizwhwq" target="_blank">Mashup</a> - this is can be
-            crafted from 4 diamonds and music discs Lightning, Shrieker, Souless, The Wither and The Ender Dragon.</li>
-        <li><a href="https://youtu.be/R8lm_xkyOwQ?si=q5zMLGCIeZjq0E76" target="_blank">Shrieker X Brute</a> - you can
-            get this one by smithing together music discs Brute and Shrieker.</li>
     </lu>
 </p>
 <br>
@@ -126,7 +126,8 @@
                                                 Sparklez</a> and it's called</p>
                                         <details>
                                             <summary><i>drum roll please</i></summary>
-                                            <p><a href="https://youtu.be/cPJUBQd-PNM?si=ACBanPeUlEwFr3uh" target="_blank"><strong>Revange</strong></a>!</p>
+                                            <p><a href="https://youtu.be/cPJUBQd-PNM?si=ACBanPeUlEwFr3uh"
+                                                    target="_blank"><strong>Revange</strong></a>!</p>
                                         </details>
                                     </details>
                                 </details>
