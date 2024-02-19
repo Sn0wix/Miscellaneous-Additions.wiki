@@ -34,6 +34,7 @@
                 <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Golden-Chainmail-Armor">Golden Chainmail Armor</a></li>
             </ul>
         </li>
+    <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Custom-Recipes">Custom Recipes</a></li>
     </ul>
 </details>
 
