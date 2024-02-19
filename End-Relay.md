@@ -1,6 +1,6 @@
 <h1>Description</h1>
 <p>It's miserable, that the dimension all about quirky teleportation has the biggest transportation problem in all of
-    minecraft. <strong>End relay</strong> (a concept by <a href="https://youtube.com/@kenadianthecatboy"
+    minecraft. <br><strong>End Relay</strong> (a concept by <a href="https://youtube.com/@kenadianthecatboy"
         target="_blank">Kenadain the catboy</a>) fixes that.<br><br></p>
 <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/end_relay.png?raw=true" alt="end relay">
 <p>

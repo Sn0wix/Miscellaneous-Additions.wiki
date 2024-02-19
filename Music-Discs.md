@@ -27,7 +27,10 @@
             rod
             strikes any music disc, it transforms into this one. </li>
         <li><a href="https://youtu.be/SOTkNS54fYE?si=QmPFhwQUJUizwhwq" target="_blank">Mashup</a> - this is can be
-            crafted from 4 diamonds and music discs Lightning, Shrieker, Souless, The Wither and The Ender Dragon.</li>
+            crafted from 4 diamonds and music discs Lightning, Shrieker, Souless, The Wither and The Ender
+            Dragon.<br><img
+                src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/recipes/mashup.png?raw=true"
+                alt="crafting of music disc Mashup"></li>
         <li><a href="https://youtu.be/UnCYHw8fsYU?si=iRnYRfC_WG_0ZQ2q" target="_blank">Mineshaft</a> - chance for it to
             spawn guess where, mineshafts*, is 6%.</li>
         <li><a href="https://youtu.be/g5DGJINVYxc?si=4JiIQv8yJjni26_5" target="_blank">No Escape (Ft. Laudividni)</a> -
@@ -42,7 +45,10 @@
         <li><a href="https://youtu.be/kAOY8SWSphc?si=9w7bHgI8Rkx3fDdw" target="_blank">Shrieker</a> - chance for it to
             spawn in Ancient City* is 15%.</li>
         <li><a href="https://youtu.be/R8lm_xkyOwQ?si=q5zMLGCIeZjq0E76" target="_blank">Shrieker X Brute</a> - you can
-            get this one by smithing together music discs Brute and Shrieker.</li>
+            get this one by smithing together music discs Brute and Shrieker.
+            <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/recipes/shrieker_x_brute.png?raw=true"
+                alt="smithing of music disc brute and shrieker">
+        </li>
         <li><a href="https://youtu.be/Nxzkt1fhbNk?si=HqEDQgRmbElUsDit" target="_blank">Souless</a> - drops from
             skeletons
             100% of the time, but only in Soul Sand valley.
@@ -71,7 +77,10 @@
         <li><a href="https://youtu.be/U03iAY4QfoI?si=EOs642CPyVw3FPHi" target="_blank">Fading Mamories</a> - this one
             should drop from trail ruins, but it doesn't work because of minecraft code.</li>
         <li><a href="https://youtu.be/HgL30FQmajA?si=AXE9zE6e3dlz7vVB" target="_blank">Final Stage</a> - you can get
-            it by smithing together musc discs The Wither, The Ender Dragon and a lava bucket.</li>
+            it by smithing together musc discs The Wither, The Ender Dragon and a lava bucket.
+            <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/recipes/final_stage.png?raw=true"
+                alt="smithing of music disc Final Stage">
+        </li>
         <li><a href="https://youtu.be/9YtT8hUKLww?si=oY6MEzybNT8Cp6xG" target="_blank">Gold Rush</a> - chance for it
             to spawn in Bastion treasure* is 20%.</li>
         <li><a href="https://youtu.be/M7pXMevcGoo?si=VNC6rp5CO9R2K2B-" target="_blank">Haunted Mansion</a> - chance
