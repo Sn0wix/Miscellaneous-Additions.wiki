@@ -14,4 +14,4 @@
     alt="crafting of chainmail armor">
 <br>
 <br>
-<p><strong>Searching for something?</strong> If you can not find the recipe you are looking for, look at the feature that is relevant to it. You will find it there.</p>
+<p><strong>Looking for something?</strong> If you can not find the recipe you are looking for, look at the feature that is relevant to it. You will find it there.</p>
