@@ -62,6 +62,7 @@
 </p>
 <br>
 <p>* this applies to one chest, not to the whole structure.</p>
+<br>
 <h3>Music Discs by <a href="https://youtube.com/@LaudividniYT" target="_blank">Laudividni</a></h3>
 <p>
     <lu>
@@ -89,8 +90,9 @@
             and in a flower forest 8%.</li>
     </lu>
     <br>
-<p>* this applies to one chest, not to the whole structure.</p>
 </p>
+<p>* this applies to one chest, not to the whole structure.</p>
+<br>
 <h3>Other Music Discs</h3>
 <p>There is also another seecret music disc. But i won't tell you what disc it is :)</p>
 <details>
