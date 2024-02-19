@@ -21,9 +21,10 @@
             in
             Pillager Outpost is 50% and in Woodland
             Mansion* 8%.</li>
-        <li><a href="https://www.youtube.com/watch?v=nTUEkoQq0mw" , target="_blank">Shulker</a> - chance for spawning in
+        <li><a href="" , target="_blank">Shulker</a> - chance for spawning in
             End
             City* is 7%.</li>
+        <li><a href="https://www.youtube.com/watch?v=nTUEkoQq0mw" , target="_blank">Husk</a> - chance for it to drop from Husk is 5%.</li>
         <li><a href="https://www.youtube.com/watch?v=Y8LDHGgN7q0" , target="_blank">The Ender Dragon</a> - chance for it
             to
             spawn in End City Treasure* is 1%.</li>
