@@ -46,6 +46,7 @@
             spawn in Ancient City* is 15%.</li>
         <li><a href="https://youtu.be/R8lm_xkyOwQ?si=q5zMLGCIeZjq0E76" target="_blank">Shrieker X Brute</a> - you can
             get this one by smiting together music discs Brute and Shrieker.
+            <br>
             <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/recipes/shrieker_x_brute.png?raw=true"
                 alt="smithing of music disc brute and shrieker" width=269>
         </li>
@@ -78,6 +79,7 @@
             should drop from trail ruins, but it doesn't work because of minecraft code.</li>
         <li><a href="https://youtu.be/HgL30FQmajA?si=AXE9zE6e3dlz7vVB" target="_blank">Final Stage</a> - you can get
             it by smiting together music discs The Wither, The Ender Dragon and a lava bucket.
+            <br>
             <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/recipes/final_stage.png?raw=true"
                 alt="smithing of music disc Final Stage" width=269>
         </li>
