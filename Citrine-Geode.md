@@ -1,0 +1,2 @@
+<h1>Description</h1>
+<p>What happens, when you heat up amethyst? It turns into citrine. So be careful when mining it, because you might encounter some hot stuff it.<br>Citrine geode can be found in overworld under the surface. It has the same spawn parameters as amethyst geode, but it is 4 times rarer, the the amethyst one.</p>
