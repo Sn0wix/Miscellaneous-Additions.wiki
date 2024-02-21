@@ -39,6 +39,13 @@
 </details>
 
 <details>
+    <summary><strong>Structures</strong></summary>
+    <ul>
+        <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Citrine-Geode">Citrine Geode</a></li>
+    </ul>
+</details>
+
+<details>
     <summary><strong>Technical stuff</strong></summary>
     <ul>
         <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Config-file">Config</a></li>
