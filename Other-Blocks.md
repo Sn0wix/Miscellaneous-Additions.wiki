@@ -1,5 +1,7 @@
 <h1>Citrine</h1>
-<p><strong>Citrine</strong> can not be found in geodes (for now at least), but it can be created by smelting amethyst in
+<p><strong>Citrine</strong> can be found in <a
+        href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Citrine-Geode"
+        target="_blank"><strong>Citrine Geodes</strong></a> and you can also get it by smelting amethyst in
     a blast furnace. It doesn't have other use other than the decorative one.</p>
 <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/recipes/citrine.png?raw=true"
     alt="blasting amethyst to citrine">

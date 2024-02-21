@@ -1,6 +1,7 @@
 <a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki"><img
         src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/wiki_logo.png?raw=true" alt="logo"></a>
 <br>
+
 <details>
     <summary><strong>Items</strong></summary>
     <ul>
@@ -14,10 +15,10 @@
 <details>
     <summary><strong>Blocks</strong></summary>
     <ul>
+        <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Corn">Corn</a></li>
         <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Copper-Doors-&-Trapdoors">Copper Doors &
                 Trapdoors</a></li>
         <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/End-Relay">End Relay</a></li>
-        <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Corn">Corn</a></li>
         <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Gunpowder-Barrel">Gunpowder Barrel</a></li>
         <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Other-Blocks">Other Blocks</a></li>
     </ul>
