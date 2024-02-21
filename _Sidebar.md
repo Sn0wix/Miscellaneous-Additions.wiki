@@ -35,6 +35,7 @@
             </ul>
         </li>
     <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Custom-Recipes">Custom Recipes</a></li>
+    <li><a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Trader-Llama-loot">Trader Llama loot</a></li>
     </ul>
 </details>
 
