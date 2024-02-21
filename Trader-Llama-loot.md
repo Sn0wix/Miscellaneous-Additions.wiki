@@ -6,6 +6,7 @@
 <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/trader_llamas.png?raw=true"
     alt="trader llamas with chests">
 <br>
+<br>
 <p>And here is an example loot.</p>
 <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/trader_llama_loot.png?raw=true"
     alt="trader llama loot">

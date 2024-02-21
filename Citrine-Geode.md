@@ -4,4 +4,4 @@
     spawn parameters as amethyst geode, but it is 4 times rarer, the the amethyst one.</p>
 <br>
 <small><em>Here is a image of citrine geode next to the amethyst one.</em></small>
-<img src="c:\Users\vanek\AppData\Local\Temp\citrine_geode.png" alt="citrine geode">
+<img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/citrine_geode.png?raw=true" alt="citrine geode">
