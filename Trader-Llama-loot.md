@@ -1,0 +1,2 @@
+<h1>Description</h1>
+<p>Trader llamas spawn with chest and in this chest, there can be some loot. This loot includes <strong>potion of invisibility, milk bucket, emeralds and items, that the wandering trader cal sell you.</strong> All the items have the same chance to be in the chest.</p>
