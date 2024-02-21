@@ -3,8 +3,6 @@
         href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki/Citrine-Geode" target="_blank"><strong>Citrine
             Geodes</strong></a> and you can also get it by smelting amethyst in
     a blast furnace. It doesn't have other use other than the decorative one.</p>
-<img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/recipes/citrine.png?raw=true"
-    alt="blasting amethyst to citrine">
 <img src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/citrine_geode.png?raw=true"
     alt="citrine geode">
 <br>
