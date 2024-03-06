@@ -12,7 +12,7 @@
             src="https://img.shields.io/badge/Github-Repository-white?logo=github"
             alt="wiki"></a>
     <a href="https://discord.gg/kYUyUA933M"><img
-            src="https://img.shields.io/discord/1156221402995761246?style=flat&label=Discord&color=5865F2"
+            src="https://img.shields.io/discord/1156221402995761246?style=flat&logo=discord&label=Discord&color=5865F2"
             alt="discord"></a>
     <a href="https://ko-fi.com/sn0wix"><img
             src="https://img.shields.io/badge/ko--fi-donate-%23FF5E5B?style=flat-square&logo=ko-fi&logoColor=white"
