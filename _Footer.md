@@ -2,10 +2,10 @@
     <a href="https://www.curseforge.com/minecraft/mc-mods/miscellaneous-additions"><img
             src="https://cf.way2muchnoise.eu/full_848433_downloads.svg"
             alt="curseforge"></a>
-    <a href=""><img
+    <a href="https://modrinth.com/mod/miscellaneous-additions"><img
             src="https://img.shields.io/modrinth/dt/7jvix69P?logo=modrinth&label=Downloads"
             alt="modrinth"></a>
-    <a href=""><img
+    <a href="https://github.com/Sn0wix/Miscellaneous-Additions/wiki"><img
             src="https://img.shields.io/badge/Github-Wiki-white?logo=github"
             alt="wiki"></a>
     <a href="https://discord.gg/kYUyUA933M"><img
