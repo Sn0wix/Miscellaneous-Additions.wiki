@@ -15,6 +15,6 @@
             src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/other_logos/discord.png?raw=true"
             alt="discord"></a>
     <a href="https://ko-fi.com/sn0wix"><img
-            src="https://github.com/Sn0wix/Miscellaneous-Additions/blob/master/images/other_logos/kofi.png?raw=true"
+            src="https://img.shields.io/badge/ko--fi-donate-%23FF5E5B?style=flat-square&logo=ko-fi&logoColor=white"
             alt="kofi"></a>
 </p>
