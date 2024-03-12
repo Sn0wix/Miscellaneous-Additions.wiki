@@ -16,6 +16,6 @@
             src="https://img.shields.io/discord/1156221402995761246?style=flat&logo=discord&label=Discord&color=5865F2"
             alt="discord"></a>
     <a href="https://ko-fi.com/sn0wix"><img
-            src="https://img.shields.io/badge/ko--fi-donate-%23FF5E5B?style=flat-square&logo=ko-fi&logoColor=white"
+            src="https://img.shields.io/badge/ko--fi-donate-%23FF5E5B?logo=ko-fi&logoColor=white"
             alt="kofi"></a>
 </p>
