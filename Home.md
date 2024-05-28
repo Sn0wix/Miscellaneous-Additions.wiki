@@ -15,7 +15,7 @@
 <br>
 <h1>FAQ</h1>
 <h2>Forge?</h2>
-<p>I have no plans for porting to forge, but if you know any forge dev or you are forge dev yourself, let me know.</p>
+<p>I have no plans for porting to forge, but if you know a forge dev or you are a forge dev yourself, let me know.</p>
 <h2>Misc or Miscellaneous?</h2>
 <p>The official name is Miscellaneous Additions, but on <a href="https://modrinth.com/mod/miscellaneous-additions"
         target="_blank">Modrinth</a>, you can find it as misc additions. The reason is simple: I want the search engine to index both misc and miscellaneous.</p>
